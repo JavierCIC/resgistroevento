@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Evento</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Registro para el evento</h1>
+
+  <div class="contenedor">
+    <form id="formulario" novalidate>
+
+      <!-- Nombre -->
+      <div id="grupo-nombre">
+        <label for="nombre">Nombre completo</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          required
+          minlength="3"
+          maxlength="50"
+          placeholder="Tu nombre y apellidos"
+        >
+        <span class="error" id="error-nombre"></span>
+      </div>
+
+      <!-- Email -->
+      <div id="grupo-email">
+        <label for="email">Correo electronico</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="ejemplo@correo.com"
+        >
+        <span class="error" id="error-email"></span>
+      </div>
+
+      <!-- Edad -->
+      <div id="grupo-edad">
+        <label for="edad">Edad</label>
+        <input
+          type="number"
+          id="edad"
+          name="edad"
+          required
+          min="18"
+          max="99"
+          placeholder="Tu edad"
+        >
+        <span class="error" id="error-edad"></span>
+      </div>
+
+      <!-- Fecha de asistencia -->
+      <div id="grupo-fecha">
+        <label for="fecha">Fecha de asistencia</label>
+        <input
+          type="date"
+          id="fecha"
+          name="fecha"
+          required
+        >
+        <span class="error" id="error-fecha"></span>
+      </div>
+
+      <!-- Tipo de entrada -->
+      <div id="grupo-entrada">
+        <label for="entrada">Tipo de entrada</label>
+        <select id="entrada" name="entrada" required>
+          <option value="">-- Selecciona una opcion --</option>
+          <option value="general">General</option>
+          <option value="vip">VIP</option>
+          <option value="estudiante">Estudiante</option>
+        </select>
+        <span class="error" id="error-entrada"></span>
+      </div>
+
+      <!-- Acepta condiciones -->
+      <div id="grupo-condiciones">
+        <label>
+          <input
+            type="checkbox"
+            id="condiciones"
+            name="condiciones"
+          >
+          Acepto los terminos y condiciones
+        </label>
+        <span class="error" id="error-condiciones"></span>
+      </div>
+
+      <!-- Comentarios -->
+      <div id="grupo-comentarios">
+        <label for="comentarios">Comentarios (opcional)</label>
+        <textarea
+          id="comentarios"
+          name="comentarios"
+          rows="3"
+          maxlength="200"
+          placeholder="Si tienes alguna duda o peticion especial..."
+        ></textarea>
+        <span class="error" id="error-comentarios"></span>
+      </div>
+
+      <button type="submit">Enviar registro</button>
+
+      <div id="mensaje-ok">
+        El formulario se ha enviado correctamente. Gracias por registrarte.
+      </div>
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
